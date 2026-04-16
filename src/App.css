@@ -1,0 +1,109 @@
+main{
+  width: 100%;
+  height: 100vh;
+  float: left;
+  background: #ccc;
+}
+section{
+  width: 100%;
+  height: 100vh;
+  background: #9bfffd;
+}
+.container {
+  width: 100%;
+  height: 100vh;
+  background: #f5f6fa;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* TÍTULO */
+.header h1 {
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  color: #2d2d2d;
+}
+
+/* BOTÕES */
+.icon-btn {
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+/* EFEITO HOVER */
+.icon-btn:hover {
+  background: #f0f0f0;
+}
+.grafico {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.grafico img {
+  width: 100%;
+  height: 40vh;
+}
+footer{
+  width: 100%;
+  height: 30vh;
+  background: #ffa4fc;
+}
+footer small{
+  width: 100%;
+  text-align: center;
+  float: left;
+  margin-top: 4vh;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+#social{
+  width: 90%;
+  height: 15vh;
+  float: left;
+  margin-left: 5%;
+  margin-top: 2vh;
+  /* background: red; */
+}
+.rs{
+  width: 25%;
+  height: auto;
+  aspect-ratio: 1/1;
+  float: left;
+  background: #fff;
+  margin-left: 6.6%;
+  margin-top: 2vh;
+  border-radius: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icone{
+  width: 50%;
+  height: auto;
+  color: #ff7ee5;
+}
